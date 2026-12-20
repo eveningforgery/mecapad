@@ -1,0 +1,29 @@
+MecaPad - démarrage rapide
+==========================
+
+1. Installe ViGEmBus 1.22.0 (une seule fois) :
+   https://github.com/nefarius/ViGEmBus/releases/tag/v1.22.0
+   fichier : ViGEmBus_1.22.0_x64_x86_arm64.exe
+
+2. HidHide : si tu l'utilises déjà (Star Citizen), il n'y a rien à faire.
+   Sinon : https://github.com/nefarius/HidHide/releases  puis redémarre le PC.
+
+3. Branche la manette et lance mecapad.exe.
+   Si Windows affiche "Windows a protégé votre ordinateur" (programme non signé) :
+   Informations complémentaires > Exécuter quand même.
+   L'icône apparaît près de l'horloge (parfois derrière la flèche ^).
+   Verte = profil "Mécanique et Précis" actif. Lance le jeu ensuite.
+
+4. Si le jeu voit deux manettes : laisse le profil actif, débranche puis rebranche la manette une fois.
+   Vérification : clic sur l'icône > Outils > Voir ce que voient les jeux
+   (une seule manette doit apparaître : "Controller (XBOX 360 For Windows)").
+
+5. Pour arrêter : clic sur l'icône > Désactiver le profil, ou Quitter.
+   Tout est remis comme avant ; ta configuration HidHide / Joystick Gremlin / vJoy n'est pas modifiée.
+
+Fréquence de sortie : 250 Hz par défaut. Clic sur l'icône > Fréquence de sortie > Automatique pour comparer
+(latence la plus faible). Le changement est immédiat.
+
+Un souci ? Clic sur l'icône > Outils > Rapport de diagnostic, et envoie le fichier qui s'ouvre.
+
+Le reste (profils perso, ligne de commande, explications) est dans README.md.

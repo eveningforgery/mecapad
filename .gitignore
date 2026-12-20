@@ -1,0 +1,6 @@
+/target
+/dist
+*.zip
+# a configuration created by running the program from the source folder
+/mecapad.toml
+*.log
